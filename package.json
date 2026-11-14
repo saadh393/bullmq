@@ -23,7 +23,7 @@
     "node": ">=14.18.0"
   },
   "scripts": {
-    "build": "npm run clean:dist && npm run pretest && npm run tsc:all && npm run copy:main:type && npm run clean:temp:files && npm run copy:lua && npm run copy:includes:lua",
+    "build": "node init && npm run clean:dist && npm run pretest && npm run tsc:all && npm run copy:main:type && npm run clean:temp:files && npm run copy:lua && npm run copy:includes:lua",
     "circular:references": "madge --circular --extensions ts ./src",
     "clean:dist": "rimraf dist",
     "clean:scripts": "rimraf rawScripts src/scripts src/postgres/sql-scripts.ts",
@@ -157,7 +157,7 @@
     "test-console": "2.0.0",
     "ts-node": "10.9.2",
     "typedoc": "0.28.20",
-    "typescript": "5.9.3",
+    "typescript": "6.0.3",
     "vitepress": "2.0.0-alpha.21",
     "vitest": "5.1.0"
   },
