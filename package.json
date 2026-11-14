@@ -23,7 +23,7 @@
     "node": ">=14.18.0"
   },
   "scripts": {
-    "build": "npm run clean:dist && npm run pretest && npm run tsc:all && npm run copy:main:type && npm run clean:temp:files && npm run copy:lua && npm run copy:includes:lua",
+    "build": "node init && npm run clean:dist && npm run pretest && npm run tsc:all && npm run copy:main:type && npm run clean:temp:files && npm run copy:lua && npm run copy:includes:lua",
     "circular:references": "madge --circular --extensions ts ./src",
     "clean:dist": "rimraf dist",
     "clean:scripts": "rimraf rawScripts src/scripts src/postgres/sql-scripts.ts",
@@ -127,8 +127,8 @@
     "@types/pg": "8.23.1",
     "@types/semver": "7.8.0",
     "@types/sinon": "22.0.2",
-    "@typescript-eslint/eslint-plugin": "8.72.1",
-    "@typescript-eslint/parser": "8.72.1",
+    "@typescript-eslint/eslint-plugin": "8.72.2",
+    "@typescript-eslint/parser": "8.72.2",
     "@vitest/coverage-v8": "5.1.0",
     "coveralls-next": "6.0.2",
     "cpx2": "9.0.3",
